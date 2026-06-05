@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecobazar</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <img src="./img/Logo.svg" alt="" />
+      <form>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" placeholder="Search" />
+        <button>Search</button>
+      </form>
+
+      <div class="heart">
+        <img src="./img/heart.svg" alt="" class="icon" />
+        <div class="shop">
+          <img src="./img/shop.svg" alt="" />
+          <p>
+            Shopping cart: <br />
+            <span>$57.00</span>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="links">
+        <div class="container phone">
+          <div style="padding: 20px; display: flex; gap: 32px">
+            <select id="home">
+              <option value="home">Home</option>
+              <option value="About">About</option>
+              <option value="Pages">Pages</option>
+              <option value="Blog">Blog</option>
+              <option value="Aboutus">About us</option>
+              <option value="Contactus">Contact us</option>
+            </select>
+            <select id="shop">
+              <option value="About">Shop</option>
+              <option value="Pages">Pages</option>
+              <option value="Blog">Blog</option>
+              <option value="Aboutus">About us</option>
+              <option value="Contactus">Contact us</option>
+              <option value="home">Home</option>
+            </select>
+            <select id="pages">
+              <option value="Pages">Pages</option>
+              <option value="Blog">Blog</option>
+              <option value="Aboutus">About us</option>
+              <option value="Contactus">Contact us</option>
+              <option value="home">Home</option>
+            </select>
+            <select id="blog">
+              <option value="Blog">Blog</option>
+              <option value="Aboutus">About us</option>
+              <option value="Contactus">Contact us</option>
+            </select>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+          </div>
+
+          <p><img src="./img/PhoneCall.svg" alt="" /> (219) 555-0114</p>
+        </div>
+      </section>
+
+      <section style="display: flex; justify-content: center; padding: 72px">
+        <img src="./img/bg.svg" alt="" />
+      </section>
+
+      <div class="card container"></div>
+
+      <div class="left-right">
+        <button class="left"><img src="./img/left.svg" alt="" /></button>
+        <button class="right"><img src="./img/right.svg" alt="" /></button>
+      </div>
+    </main>
+
+    <footer></footer>
+
+    <script src="./js/second.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

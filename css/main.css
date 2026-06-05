@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 27.5px;
+  padding-left: 0;
+}
+
+form {
+  width: 100%;
+  max-width: 498px;
+  padding-left: 12px;
+  border: 1px solid #e5e5e5;
+
+  input {
+    margin-left: 5px;
+    width: 72.9%;
+    border: none;
+    outline: none;
+  }
+
+  button {
+    width: 98px;
+    /* height: 100%; */
+    border: none;
+    color: white;
+    padding: 14px 24px;
+    background: #00b207;
+  }
+}
+
+.heart {
+  display: flex;
+}
+
+.icon {
+  padding-right: 18px;
+  border-right: 1px solid #e5e5e5;
+}
+
+.shop {
+  display: flex;
+  gap: 12px;
+  padding-left: 16px;
+}
+
+.links {
+  display: flex;
+  justify-content: space-between;
+  background: #1a1a1a;
+
+  select {
+    width: 62px;
+    color: white;
+    border: none;
+    background: #1a1a1a;
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+}
+
+.phone {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  p {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+  }
+}
+
+.card {
+  display: grid;
+  padding: 72px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.card-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.card-body h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.card-body p {
+  font-weight: 700;
+}
+
+.left-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding-bottom: 72px;
+
+  button {
+    border: none;
+    border-radius: 50%;
+    background: none;
+  }
+}
